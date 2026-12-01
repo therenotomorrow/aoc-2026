@@ -1,14 +1,14 @@
 Advent Of Code 2026
 ===================
 
-How I spent my fourth and **again last** :) time solving [Advent Of Code](https://adventofcode.com/) for 2026.
+How I spent my fourth and **again last** :rofl: time solving [Advent Of Code](https://adventofcode.com/) for 2026.
 
 Solutions
 ---------
 
 | Problem                                           | Solution               |
 |:--------------------------------------------------|:-----------------------|
-| [Dusty Shed](https://adventofcode.com/2026/day/1) | [day01.go](internal/days/day01.go) |
+| [Dusty Shed](https://adventofcode.com/2026/day/1) | [day01.go](./internal/aoc/day01.go) |
 
 System Requirements
 -------------------
