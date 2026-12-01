@@ -1,0 +1,47 @@
+Advent Of Code 2026
+===================
+
+How I spent my fourth and **again last** :) time solving [Advent Of Code](https://adventofcode.com/) for 2026.
+
+Solutions
+---------
+
+| Problem                                           | Solution               |
+|:--------------------------------------------------|:-----------------------|
+| [Dusty Shed](https://adventofcode.com/2026/day/1) | [day01.go](internal/days/day01.go) |
+
+System Requirements
+-------------------
+
+```shell
+> go version
+# go version go1.27.3
+
+just --version
+# just 1.59.0
+```
+
+Development
+-----------
+
+```shell
+# install dependencies
+go mod tidy
+
+# check code integrity
+just install code test
+
+# setup safe development (optional)
+git config --local core.hooksPath .githooks
+```
+
+Testing
+-------
+
+```shell
+# run quick checks
+just test smoke # or just test
+
+# run with coverage
+just test cover
+```

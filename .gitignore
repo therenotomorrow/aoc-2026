@@ -1,0 +1,12 @@
+# environemnt
+.idea
+.go-version
+bin
+skills
+
+# caches
+coverage*
+
+# hidden entities
+.ignore*
+ignore*
