@@ -22,6 +22,19 @@ linters:
         - error
         - stdlib
         - generic
+    varnamelen:
+      ignore-names:
+        - x
+        - y
+        - x0
+        - y0
+  exclusions:
+    generated: strict
+    warn-unused: true
+    rules:
+      - path: _test\.go
+        linters:
+          - dupl
 
 formatters:
   enable:

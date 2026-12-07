@@ -10,7 +10,7 @@ import (
 )
 
 type Day01 struct {
-	input []int
+	ids []int
 }
 
 func NewDay01(input string) Day01 {
@@ -25,7 +25,7 @@ func NewDay01(input string) Day01 {
 		ids = append(ids, id)
 	}
 
-	return Day01{input: ids}
+	return Day01{ids: ids}
 }
 
 func (d Day01) Star1() int {
@@ -48,7 +48,7 @@ func (d Day01) fillBuckets() []int {
 	const size = 1000
 
 	buckets := make([]int, size)
-	for _, id := range d.input {
+	for _, id := range d.ids {
 		buckets[id]++
 	}
 

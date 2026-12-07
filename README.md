@@ -6,9 +6,11 @@ How I spent my fourth and **again last** :rofl: time solving [Advent Of Code](ht
 Solutions
 ---------
 
-| Problem                                           | Solution               |
-|:--------------------------------------------------|:-----------------------|
-| [Dusty Shed](https://adventofcode.com/2026/day/1) | [day01.go](./internal/aoc/day01.go) |
+| Problem                                                     | Solution                            |
+|:------------------------------------------------------------|:------------------------------------|
+| [Dusty Shed](https://adventofcode.com/2026/day/1)           | [day01.go](./internal/aoc/day01.go) |
+| [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [day02.go](./internal/aoc/day02.go) |
+| [Foggy Forest](https://adventofcode.com/2026/day/3)         | [day03.go](./internal/aoc/day03.go) |
 
 System Requirements
 -------------------
