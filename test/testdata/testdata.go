@@ -5,6 +5,8 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
+	"github.com/therenotomorrow/aoc-2026/pkg/errorx"
+	"github.com/therenotomorrow/ex"
 )
 
 type Tests struct {
@@ -37,14 +39,19 @@ func (t Tests) cases() []testCase {
 
 	switch t.Day {
 	case 1:
-		tests[0].input = Day01Smoke
-		tests[1].input = Day01Stars
+		tests[0].input = day01Smoke
+		tests[1].input = day01Stars
 	case 2:
-		tests[0].input = Day02Smoke
-		tests[1].input = Day02Stars
+		tests[0].input = day02Smoke
+		tests[1].input = day02Stars
 	case 3:
-		tests[0].input = Day03Smoke
-		tests[1].input = Day03Stars
+		tests[0].input = day03Smoke
+		tests[1].input = day03Stars
+	case 4:
+		tests[0].input = day04Smoke
+		tests[1].input = day04Stars
+	default:
+		ex.Panic(errorx.ErrDayNotDefined)
 	}
 
 	return tests
@@ -68,17 +75,22 @@ func (t Tests) Run(tt *testing.T, fn TestFunc) {
 
 var (
 	//go:embed day01/smoke.txt
-	Day01Smoke string
+	day01Smoke string
 	//go:embed day01/stars.txt
-	Day01Stars string
+	day01Stars string
 
 	//go:embed day02/smoke.txt
-	Day02Smoke string
+	day02Smoke string
 	//go:embed day02/stars.txt
-	Day02Stars string
+	day02Stars string
 
 	//go:embed day03/smoke.txt
-	Day03Smoke string
+	day03Smoke string
 	//go:embed day03/stars.txt
-	Day03Stars string
+	day03Stars string
+
+	//go:embed day04/smoke.txt
+	day04Smoke string
+	//go:embed day04/stars.txt
+	day04Stars string
 )
