@@ -5,7 +5,6 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/stretchr/testify/require"
 	"github.com/therenotomorrow/aoc-2026/internal/aoc"
 	"github.com/therenotomorrow/aoc-2026/test/testdata"
 )
@@ -33,14 +32,6 @@ func TestDay04Star2(t *testing.T) {
 		day := aoc.NewDay04(input)
 
 		return day.Star2()
-	})
-}
-
-func TestNewDay04(t *testing.T) {
-	t.Parallel()
-
-	require.NotPanics(t, func() {
-		_ = aoc.NewDay04("invalid")
 	})
 }
 

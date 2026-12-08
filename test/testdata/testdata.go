@@ -31,6 +31,22 @@ type testCase struct {
 	want  int
 }
 
+type TestFunc func(input string) int
+
+func (t Tests) Run(tt *testing.T, fn TestFunc) {
+	tt.Helper()
+
+	for _, test := range t.cases() {
+		tt.Run(test.name, func(t *testing.T) {
+			t.Parallel()
+
+			got := fn(test.input)
+
+			assert.Equal(t, test.want, got)
+		})
+	}
+}
+
 func (t Tests) cases() []testCase {
 	tests := []testCase{
 		{name: "smoke", input: "", want: t.smoke},
@@ -50,27 +66,14 @@ func (t Tests) cases() []testCase {
 	case 4:
 		tests[0].input = day04Smoke
 		tests[1].input = day04Stars
+	case 5:
+		tests[0].input = day05Smoke
+		tests[1].input = day05Stars
 	default:
 		ex.Panic(errorx.ErrDayNotDefined)
 	}
 
 	return tests
-}
-
-type TestFunc func(input string) int
-
-func (t Tests) Run(tt *testing.T, fn TestFunc) {
-	tt.Helper()
-
-	for _, test := range t.cases() {
-		tt.Run(test.name, func(t *testing.T) {
-			t.Parallel()
-
-			got := fn(test.input)
-
-			assert.Equal(t, test.want, got)
-		})
-	}
 }
 
 var (
@@ -93,4 +96,9 @@ var (
 	day04Smoke string
 	//go:embed day04/stars.txt
 	day04Stars string
+
+	//go:embed day05/smoke.txt
+	day05Smoke string
+	//go:embed day05/stars.txt
+	day05Stars string
 )

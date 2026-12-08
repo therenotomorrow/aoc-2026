@@ -1,12 +1,9 @@
 package aoc
 
 import (
-	"strconv"
 	"strings"
 
-	"github.com/therenotomorrow/aoc-2026/pkg/errorx"
 	"github.com/therenotomorrow/aoc-2026/pkg/mathx"
-	"github.com/therenotomorrow/ex"
 )
 
 type Day01 struct {
@@ -17,11 +14,7 @@ func NewDay01(input string) Day01 {
 	ids := make([]int, 0)
 
 	for line := range strings.FieldsSeq(input) {
-		id, err := strconv.Atoi(line)
-		if err != nil {
-			ex.Panic(errorx.ErrInvalidInput.Because(err))
-		}
-
+		id := mathx.MustAtoi(line)
 		ids = append(ids, id)
 	}
 

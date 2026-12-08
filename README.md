@@ -12,6 +12,7 @@ Solutions
 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [day02.go](./internal/aoc/day02.go) |
 | [Foggy Forest](https://adventofcode.com/2026/day/3)         | [day03.go](./internal/aoc/day03.go) |
 | [Perilous Pier](https://adventofcode.com/2026/day/4)        | [day04.go](./internal/aoc/day04.go) |
+| [Rhythmic Factory](https://adventofcode.com/2026/day/5)     | [day05.go](./internal/aoc/day05.go) |
 
 System Requirements
 -------------------

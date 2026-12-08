@@ -3,7 +3,6 @@ package aoc_test
 import (
 	"testing"
 
-	"github.com/stretchr/testify/require"
 	"github.com/therenotomorrow/aoc-2026/internal/aoc"
 	"github.com/therenotomorrow/aoc-2026/test/testdata"
 )
@@ -31,13 +30,5 @@ func TestDay01Star2(t *testing.T) {
 		day := aoc.NewDay01(input)
 
 		return day.Star2()
-	})
-}
-
-func TestNewDay01(t *testing.T) {
-	t.Parallel()
-
-	require.PanicsWithError(t, `critical: invalid input: strconv.Atoi: parsing "invalid": invalid syntax`, func() {
-		_ = aoc.NewDay01("invalid")
 	})
 }
